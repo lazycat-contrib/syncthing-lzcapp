@@ -1,5 +1,5 @@
 package: community.lazycat.app.syncthing
-version: 2.1.7
+version: 2.2.0
 name: Syncthing
 description: Continuous file synchronization between devices, private and peer-to-peer
 min_os_version: "1.5.0"

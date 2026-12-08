@@ -31,11 +31,10 @@ application:
         - /*
       do:
         - src: file:///lzcapp/pkg/content/lazycat-injects/lzc-file-chooser-inject.js
-
 services:
   syncthing:
-    # upstream: docker.io/syncthing/syncthing:2.1.7
-    image: docker.1ms.run/syncthing/syncthing:2.1.7
+    # upstream: docker.io/syncthing/syncthing:2.2.0
+    image: docker.1ms.run/syncthing/syncthing:2.2.0
     hostname: syncthing-lazycat
     environment:
       - PUID=1000
@@ -56,7 +55,6 @@ services:
       start_period: 30s
     binds:
       - /lzcapp/var/syncthing:/var/syncthing
-
 usage: |
   Syncthing 是点对点的持续文件同步工具。首次打开 Web GUI 会提示设置用户名密码（免密登录参数已预置）。
   同步协议端口 22000（TCP/UDP）与本地发现端口 21027/UDP 已通过应用间直通开放，其他设备可通过
